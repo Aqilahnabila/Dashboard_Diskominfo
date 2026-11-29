@@ -1290,6 +1290,5 @@ with tab_unduh:
 
 st.markdown("---")
 st.caption(
-    "Dashboard Analisis CCTV · Dibuat dengan Streamlit · "
-    "Pastikan data yang diunggah berasal dari sumber yang valid untuk hasil analisis yang akurat."
+    "Dashboard Analisis CCTV · Dibuat oleh Dinas Komunikasi dan Informatika Kota Madiun "
 )
