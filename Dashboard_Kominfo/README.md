@@ -39,7 +39,7 @@ harian, baris "Total", lalu baris kosong sebagai pemisah sebelum lokasi berikutn
 kategori (Orang/Motor/Mobil/Truk/Bus) boleh berbeda antar lokasi — sistem membaca susunan kolom
 dari baris header masing-masing blok secara otomatis.
 
-**Format 2 — Tabel tidy standar (fallback):**
+**Format 2 — Tabel standar:**
 Satu baris header di baris pertama, dengan kolom yang mencakup nama lokasi (`Lokasi`), tanggal
 (`Tanggal`/`Waktu`), dan satu atau lebih kolom kategori (`Motor`, `Mobil`, `Truk`, `Bus`, `Orang`),
 serta opsional kolom `Total`.
