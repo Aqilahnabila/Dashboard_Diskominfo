@@ -710,6 +710,8 @@ with tab_tren:
             )
         )
 
+        tren_lokasi["Total_fmt"] = tren_lokasi["Total"].map(_fmt_id)
+        
         col_reset, _ = st.columns([1, 5])
         with col_reset:
             if st.button("Reset", key="btn_reset_tren_lokasi"):
@@ -718,7 +720,7 @@ with tab_tren:
 
         chart_lokasi = (
             alt.Chart(tren_lokasi)
-            .mark_line()
+            .mark_line(point=True)
             .encode(
                 x=alt.X(
                     "Periode:N",
@@ -737,6 +739,11 @@ with tab_tren:
                     "Lokasi:N",
                     title="Lokasi",
                 ),
+                tooltip=[
+                    alt.Tooltip("Periode:N", title="Periode"),
+                    alt.Tooltip("Lokasi:N", title="Lokasi"),
+                    alt.Tooltip("Total_fmt:N", title="Total Volume"),
+                ],
             )
             .properties(height=350)
             .add_params(
