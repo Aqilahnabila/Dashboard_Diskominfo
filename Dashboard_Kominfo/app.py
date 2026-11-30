@@ -620,6 +620,7 @@ st.session_state.setdefault("reset_tren_lokasi", 0)
 with tab_tren:
     st.subheader(f"Tren Volume Lalu Lintas ({periode})")
     tren = agg.groupby("Periode", as_index=False)["Total"].sum()
+    tren["Total_fmt"] = tren["Total"].map(_fmt_id)
 
     if periode == "Harian":
         tren["Periode"] = pd.to_datetime(
@@ -634,7 +635,7 @@ with tab_tren:
 
     chart_tren = (
         alt.Chart(tren)
-        .mark_line()
+        .mark_line(point=True)
         .encode(
             x=alt.X(
                 "Periode:N",
@@ -649,6 +650,10 @@ with tab_tren:
                 labelExpr="replace(format(datum.value, ',.0f'), /,/g, '.')"
                 ),
             ),
+            tooltip=[
+                alt.Tooltip("Periode:N", title="Periode"),
+                alt.Tooltip("Total_fmt:N", title="Total Volume"),
+            ],
         )
         .properties(height=350)
         .add_params(
