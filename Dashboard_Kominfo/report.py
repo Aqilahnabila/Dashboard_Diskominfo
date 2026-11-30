@@ -500,7 +500,7 @@ def _force_update_fields_on_open(doc):
     """Word akan memperbarui field (Daftar Isi) saat dokumen dibuka."""
     settings = doc.settings.element
     uf = OxmlElement("w:updateFields")
-    uf.set(qn("w:val"), "true")
+    uf.set(qn("w:val"), "false")
     anchors = [
         "hdrShapeDefaults",
         "footnotePr",
@@ -2838,10 +2838,6 @@ def _build_toc(doc):
         r = tp.add_run()
         fc = OxmlElement("w:fldChar")
         fc.set(qn("w:fldCharType"), kind)
-
-        if kind == "begin":
-            fc.set(qn("w:dirty"), "true")
-        
         r._r.append(fc)
         return r
 
