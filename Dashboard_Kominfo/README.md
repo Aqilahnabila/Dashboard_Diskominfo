@@ -1,7 +1,6 @@
 # 🚦 Dashboard Analisis Data Lalu Lintas
 
-Dashboard Streamlit untuk menganalisis data hasil rekap CCTV (jumlah orang/motor/mobil/truk/bus
-per lokasi per hari). Cukup unggah file Excel/CSV, data langsung dibersihkan dan dianalisis, lalu
+Dashboard ini digunakan untuk menganalisis data hasil rekap CCTV lalu lintas. Cukup unggah file Excel/CSV, data otomatis dibersihkan dan dianalisis, lalu
 ditampilkan sebagai dashboard interaktif — lengkap dengan opsi unduh **laporan Word**.
 
 ## Fitur
@@ -14,8 +13,7 @@ ditampilkan sebagai dashboard interaktif — lengkap dengan opsi unduh **laporan
   (**Harian / Mingguan / Bulanan / Keseluruhan**).
 - **Dashboard lengkap**: KPI utama, tren volume, perbandingan antar lokasi, komposisi jenis
   kendaraan/orang, status kualitas data, dan tabel data detail (bisa diunduh sebagai CSV).
-- **Unduh hasil analisis** dalam 2 format tambahan:
-  - 📄 **Laporan Word (.docx)** — ringkasan eksekutif otomatis (narasi insight), KPI, grafik, tabel
+- **Unduh hasil analisis** dalam bentuk **Laporan Word (.docx)** yang berisikan ringkasan eksekutif otomatis (narasi insight), KPI, grafik, tabel
     ringkasan per lokasi, dan catatan kualitas data.
 
 ## Cara Menjalankan
